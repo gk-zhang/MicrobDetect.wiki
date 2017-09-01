@@ -26,7 +26,19 @@ MicrobDetect runs under Ubuntu/Linux and requires the following software tools t
 
 Here we take 4 samples from the Human Microbiome Project are of subjects ID_763496533 and ID_763577454 at 2 different times, as [PanPhlAn](https://bitbucket.org/CibioCM/panphlan/wiki/Tutorial) has done, as an example: 
 
+**sampleID_subjectID**
 
+SRS013951_763496533
+SRS019161_763496533
+
+SRS014459_763577454
+SRS015065_763577454 
+
+Download them using wget:
+> wget -P samples https://www.dropbox.com/sh/5vxicumnz3adiwi/AACyBh4CUJFJ1P6a-ypzHvlua/SRS013951.tar.bz2
+> wget -P samples https://www.dropbox.com/sh/5vxicumnz3adiwi/AAA4CVLuQVzg9-9ql4pAQxL0a/SRS014459.tar.bz2
+> wget -P samples https://www.dropbox.com/sh/5vxicumnz3adiwi/AABslonWx4_V7L9ugEbSN3XFa/SRS015065.tar.bz2
+> wget -P samples https://www.dropbox.com/sh/5vxicumnz3adiwi/AACanDqRyhaX0G6Dtf4NPTVwa/SRS019161.tar.bz2
 
 ## c) filter out the host reads
 
