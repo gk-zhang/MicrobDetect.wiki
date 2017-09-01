@@ -45,6 +45,7 @@ Download them using wget:
 `wget -P samples https://www.dropbox.com/sh/5vxicumnz3adiwi/AACanDqRyhaX0G6Dtf4NPTVwa/SRS019161.tar.bz2`
 
 ## c) filter out the host reads
+This step is optional but essential in some cases, e.g. if the samples are clinical samples where the host human DNA dominates.
 
 ## d) prepare the microbial/pathogen reference sequence from Patric database
 
