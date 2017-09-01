@@ -22,16 +22,20 @@ MicrobDetect runs under Ubuntu/Linux and requires the following software tools t
 * bowtie2
 * R
 
-* b) Download clinical whole genome sequencing samples:
+## b) Download clinical whole genome sequencing samples:
 
-c) filter out the host reads
+Here we take 4 samples from the Human Microbiome Project are of subjects ID_763496533 and ID_763577454 at 2 different times, as [PanPhlAn](https://bitbucket.org/CibioCM/panphlan/wiki/Tutorial) has done, as an example: 
 
-d) prepare the microbial/pathogen reference sequence from Patric database
 
-e) map samples against reference database
 
-d) evaluate and estimate the microbial abundance
+## c) filter out the host reads
 
-f) profiling the microbial abundance for all the samples
+## d) prepare the microbial/pathogen reference sequence from Patric database
 
-g) downstream statistical analysis combining clinical data
+## e) map samples against reference database
+
+## d) evaluate and estimate the microbial abundance
+
+## f) profiling the microbial abundance for all the samples
+
+## g) downstream statistical analysis combining clinical data
